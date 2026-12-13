@@ -117,6 +117,8 @@ footer{background:var(--navy-dark);color:#d9dde0;text-align:center;padding:1.5re
 .pagination{display:flex;justify-content:center;gap:.45rem;align-items:center;margin:1rem 0;font:.85rem Arial,sans-serif;line-height:1.55;flex-wrap:wrap}
 .pagination button,.pagination button:hover,.pagination button:focus,.pagination button:disabled{all:revert}
 .pagination span{all:revert;font:inherit;line-height:inherit}
+
+.page-end{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:.5rem 1rem;margin-top:1.5rem;font-family:Arial,Helvetica,sans-serif}.page-end .back-link,.page-end .last-updated{margin:0;font:inherit}.page-end .last-updated{margin-left:auto;text-align:right;color:var(--muted)}
 </style>
 </head>
 <body>
@@ -135,7 +137,7 @@ footer{background:var(--navy-dark);color:#d9dde0;text-align:center;padding:1.5re
 <li><a href="search.html">Search</a></li><li><a href="contact.html">Contact</a></li><li><a href="blog.html">Blog</a></li></ul>
 </div>
 </nav>
-<main><div class="breadcrumb"><a href="index.html">Home</a> / <a href="naval-arms-control.html">Naval History Document Archive</a> / TNA ADM Files</div><h1 class="page-title">TNA ADM Files</h1><section class="intro-text"><p>The following table lists the ADM files from The National Archives in Kew, London, that I hold documents from. The files are categorised as:</p><ol><li><strong>Copy Held</strong> – I believe I have a copy of the entire file.</li><li><strong>Part Copy</strong> – Could mean anything from I have a small extract, to I actually have the entire file, but haven’t been able to confirm it. The number in parentheses is an estimate of the number of pages I have from the file.</li><li><strong>Document obtained from alternate source</strong> – I have a copy of what I believe is the document held in the TNA file, however I obtained it from a different repository (normally applies to manuals).</li></ol><p>Ships Logs from the ADM 53 series are held in a separate table that can be viewed <a href="adm-53-table.html">here</a>.</p><p>Note that some of these files were provided to me by other researchers, and I may be unable to share them without obtaining specific consent from the original photographer.</p><p>In total, I have over 600,000 pages of documents from ADM files – which may sound like a lot, but in reality it is just a drop in the ocean!</p><p>But if you are planning on retrieving documents from ADM files in the National Archives, then it may pay to check whether I already hold some of the files you are planning to copy. It may be advantageous to come to an arrangement beforehand whereby you copy alternative files, and then we ‘exchange’ documents afterwards.</p></section><section class="research-feedback">
+<main><div class="breadcrumb"><a href="index.html">Home</a> &gt; <a href="naval-arms-control.html">Naval History Document Archive</a> &gt; TNA ADM Files</div><h1 class="page-title">TNA ADM Files</h1><section class="intro-text"><p>The following table lists the ADM files from The National Archives in Kew, London, that I hold documents from. The files are categorised as:</p><ol><li><strong>Copy Held</strong> – I believe I have a copy of the entire file.</li><li><strong>Part Copy</strong> – Could mean anything from I have a small extract, to I actually have the entire file, but haven’t been able to confirm it. The number in parentheses is an estimate of the number of pages I have from the file.</li><li><strong>Document obtained from alternate source</strong> – I have a copy of what I believe is the document held in the TNA file, however I obtained it from a different repository (normally applies to manuals).</li></ol><p>Ships Logs from the ADM 53 series are held in a separate table that can be viewed <a href="adm-53-table.html">here</a>.</p><p>Note that some of these files were provided to me by other researchers, and I may be unable to share them without obtaining specific consent from the original photographer.</p><p>In total, I have over 600,000 pages of documents from ADM files – which may sound like a lot, but in reality it is just a drop in the ocean!</p><p>But if you are planning on retrieving documents from ADM files in the National Archives, then it may pay to check whether I already hold some of the files you are planning to copy. It may be advantageous to come to an arrangement beforehand whereby you copy alternative files, and then we ‘exchange’ documents afterwards.</p></section><section class="research-feedback">
 <h2>Corrections and additions welcome</h2>
 <p>If you can provide corrections, or would like to discuss exchanging copies of archival material, I would be pleased to hear from you. Please use the <a href="contact.html">Contact page</a>.</p>
 </section><section class="controls">
@@ -193,8 +195,8 @@ footer{background:var(--navy-dark);color:#d9dde0;text-align:center;padding:1.5re
 </thead>
 <tbody id="matrixBody"></tbody>
 </table>
-</div><div class="pagination"><button aria-label="First page" id="firstPage" type="button">First</button><button aria-label="Previous page" id="prevPage" type="button">Previous</button><span id="pageStatus"></span><button aria-label="Next page" id="nextPage" type="button">Next</button><button aria-label="Last page" id="lastPage" type="button">Last</button></div><p class="back-link"><a href="naval-arms-control.html">← Back to Naval History Document Archive</a></p></main>
-<footer><p class="footer-links"><a href="contact.html">Contact</a> | <a href="whats-new.html">What's New</a></p><p class="footer-feedback">Corrections, additions and information about relevant sources are welcome.</p>
+</div><div class="pagination"><button aria-label="First page" id="firstPage" type="button">First</button><button aria-label="Previous page" id="prevPage" type="button">Previous</button><span id="pageStatus"></span><button aria-label="Next page" id="nextPage" type="button">Next</button><button aria-label="Last page" id="lastPage" type="button">Last</button></div><div class="page-end"><p class="back-link"><a href="naval-arms-control.html">← Back to Naval History Document Archive</a></p><p class="last-updated">Last updated <time datetime="2026-12-13">13 December 2026</time></p></div></main>
+<footer><p class="footer-links"><a href="contact.html">Contact</a> | <a href="whats-new.html">What's New</a> | <a href="sitemap.html">Site Map</a></p><p class="footer-feedback">Corrections, additions and information about relevant sources are welcome.</p>
 <p>© Dr David Chessum | The Naval History of Interwar Naval Arms Control</p>
 <p><em>Ego sum nauta</em></p>
 </footer>
@@ -4431,6 +4433,13 @@ const DATA = [
     "Status": "Part Copy (21)"
   },
   {
+    "File": "ADM 1/9577",
+    "Title": "Anglo-Soviet Naval Agreement: information received",
+    "Date": "1937-38",
+    "Status": "Copy Held",
+    "Link": "https://discovery.nationalarchives.gov.uk/details/r/C4791496"
+  },
+  {
     "File": "ADM 1/9581",
     "Title": "US Ships PHILADELPHIA and FANNING: reports",
     "Date": "1938",
@@ -4521,6 +4530,13 @@ const DATA = [
     "Status": "Copy Held"
   },
   {
+    "File": "ADM 1/9694",
+    "Title": "Honours and Awards: numbers allocated to various Government Departments, standards required etc",
+    "Date": "1927-39",
+    "Status": "Copy Held",
+    "Link": "https://discovery.nationalarchives.gov.uk/details/r/C4793856"
+  },
+  {
     "File": "ADM 1/9822",
     "Title": "Conversations between Captain Ingersoll USN and Naval Staff at Admiralty",
     "Date": "1937-38",
@@ -4549,6 +4565,13 @@ const DATA = [
     "Title": "Loan of HMS Erebus to South Africa",
     "Date": "1939",
     "Status": "Copy Held"
+  },
+  {
+    "File": "ADM 1/9861",
+    "Title": "Scapa Flow: Air protection",
+    "Date": "1939",
+    "Status": "Copy Held",
+    "Link": "https://discovery.nationalarchives.gov.uk/details/r/C4789876"
   },
   {
     "File": "ADM 1/9873",
@@ -25335,7 +25358,7 @@ function render() {
   const pageRows = data.slice(start,end);
 
   document.getElementById("matrixBody").innerHTML = pageRows.map(row => `<tr>
-    <td class="ref">${formatCell(row.File)}</td>
+    <td class="ref">${row.Link ? '<a href="' + escapeHtml(row.Link) + '" target="_blank" rel="noopener">' + formatCell(row.File) + '</a>' : formatCell(row.File)}</td>
     <td class="title">${formatCell(row.Title)}</td>
     <td class="date">${formatCell(row.Date)}</td>
     <td>${formatCell(row.Status)}</td>
